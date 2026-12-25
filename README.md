@@ -42,7 +42,6 @@
 <a href="https://cutwave-rose.vercel.app"><img src="assets/card-cutwave.svg" width="410" alt="Cutwave: trim, compress and extract audio from video in the browser. Open the live site." /></a>
 <a href="https://aliqasimnasser1-afk.github.io/rift/"><img src="assets/card-rift.svg" width="410" alt="Rift: send files directly between phone and PC. Open the live site." /></a>
 <a href="https://aliqasimnasser1-afk.github.io/tuvex/"><img src="assets/card-tuvex.svg" width="410" alt="Tuvex: cut, split, mute and shrink videos in the browser. Open the live site." /></a>
-<img src="assets/card-platforms.svg" width="410" alt="Business Platforms: authentication, HR, finance and fleet systems built in a team" />
 
 **Source code:** [Cutwave](https://github.com/aliqasimnasser1-afk/cutwave) · [Rift](https://github.com/aliqasimnasser1-afk/rift) · [Tuvex](https://github.com/aliqasimnasser1-afk/tuvex)
 
