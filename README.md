@@ -13,7 +13,6 @@
 
 <img src="assets/stat-prs.svg" width="150" alt="680+ merged pull requests" />
 <img src="assets/stat-month.svg" width="150" alt="200+ pull requests merged in one month" />
-<img src="assets/stat-apps.svg" width="150" alt="3 live web apps" />
 
 <sub>Most of my work lives in private company repositories, so the contribution graph shows only part of it.</sub>
 
