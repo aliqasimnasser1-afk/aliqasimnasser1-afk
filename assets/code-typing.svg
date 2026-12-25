@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="260" viewBox="0 0 520 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="260" viewBox="0 0 520 260" role="img" aria-label="Code window introducing Ali: backend engineer, Python, JavaScript and Docker, based in Medina">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#b30012"/>
@@ -22,7 +22,7 @@
   <g font-family="'Fira Code', Consolas, monospace" font-size="18" xml:space="preserve">
     <g clip-path="url(#c0)"><text x="30" y="80"><tspan fill="#ff7b72">const</tspan><tspan fill="#e6edf3"> ali = {</tspan></text></g>
     <g clip-path="url(#c1)"><text x="30" y="108"><tspan fill="#e6edf3">  role: </tspan><tspan fill="#ff9a9a">"Backend Engineer"</tspan><tspan fill="#e6edf3">,</tspan></text></g>
-    <g clip-path="url(#c2)"><text x="30" y="136"><tspan fill="#e6edf3">  stack: [</tspan><tspan fill="#ff9a9a">"Python"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#ff9a9a">"Docker"</tspan><tspan fill="#e6edf3">],</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="30" y="136"><tspan fill="#e6edf3">  stack: [</tspan><tspan fill="#ff9a9a">"Python"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#ff9a9a">"JS"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#ff9a9a">"Docker"</tspan><tspan fill="#e6edf3">],</tspan></text></g>
     <g clip-path="url(#c3)"><text x="30" y="164"><tspan fill="#e6edf3">  city: </tspan><tspan fill="#ff9a9a">"Medina, SA"</tspan><tspan fill="#e6edf3">,</tspan></text></g>
     <g clip-path="url(#c4)"><text x="30" y="192"><tspan fill="#e6edf3">  openToWork: </tspan><tspan fill="#ff6b6b">true</tspan><tspan fill="#e6edf3">,</tspan></text></g>
     <g clip-path="url(#c5)"><text x="30" y="220"><tspan fill="#e6edf3">};</tspan></text></g>

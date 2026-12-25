@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="240" viewBox="0 0 854 240" role="img" aria-label="Ali Qasim - Backend and Full-Stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="240" viewBox="0 0 854 240" role="img" aria-label="Ali Qasim, Backend and Full-Stack Engineer">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#b30012"/>
-<stop offset="0.5" stop-color="#3a0006"/>
-<stop offset="1" stop-color="#0a0000"/>
-</linearGradient>
-<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#ffffff"/>
-<stop offset="0.5" stop-color="#ffb3b3"/>
-<stop offset="1" stop-color="#ffffff"/>
-</linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b30012"/><stop offset=".5" stop-color="#3a0006"/><stop offset="1" stop-color="#0a0000"/></linearGradient>
+<linearGradient id="name" gradientUnits="userSpaceOnUse" x1="227" y1="0" x2="627" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#ff8f8f"/><stop offset="1" stop-color="#fff"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="400 0" dur="7s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff2a36" stop-opacity=".45"/><stop offset="1" stop-color="#ff2a36" stop-opacity="0"/></radialGradient>
+<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#ff3b3b" stop-opacity="0"/><stop offset=".5" stop-color="#ff3b3b"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
 <clipPath id="r"><rect width="854" height="240" rx="14"/></clipPath>
 </defs>
 <g clip-path="url(#r)">
 <rect width="854" height="240" fill="url(#bg)"/>
+<rect width="854" height="240" fill="url(#grid)"/>
+<ellipse cx="427" cy="100" rx="330" ry="120" fill="url(#glow)"><animate attributeName="opacity" values=".55;1;.55" dur="6s" repeatCount="indefinite"/></ellipse>
 <path d="M0 190 Q 213 150 427 190 T 854 190 V240 H0 Z" fill="#e50914" fill-opacity="0.18">
 <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 190 Q 213 150 427 190 T 854 190 V240 H0 Z;M0 190 Q 213 230 427 190 T 854 190 V240 H0 Z;M0 190 Q 213 150 427 190 T 854 190 V240 H0 Z"/>
 </path>
@@ -67,6 +64,7 @@
 <circle cx="173" cy="162" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.8s" begin="4.0s" repeatCount="indefinite"/></circle>
 <circle cx="361" cy="162" r="2.0" fill="#fff"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.6s" begin="1.7s" repeatCount="indefinite"/></circle>
 </g>
-<text x="427" y="116" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="url(#name)">Ali Qasim</text>
-<text x="427" y="158" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#ffd0d0" letter-spacing="2">Backend &amp; Full-Stack Engineer</text>
+<text x="427" y="104" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="url(#name)">Ali Qasim</text>
+<rect x="327" y="123" width="200" height="2" fill="url(#line)"/>
+<text x="427" y="156" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#ffd0d0" letter-spacing="2">Backend &amp; Full-Stack Engineer</text>
 </svg>
